@@ -1,0 +1,81 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Laravel build & runtime
+/public/hot
+/public/storage
+/public/build
+/storage/*.key
+/storage/pail
+/storage/app/temp
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/framework/testing/*
+!/storage/framework/testing/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+
+# Environment & secrets
+.env
+.env.backup
+.env.production
+.env.*.local
+.env.local
+auth.json
+
+# Test & build artifacts
+.phpunit.result.cache
+.phpunit.cache
+/coverage
+/.phpactor.json
+
+# Homestead / local dev
+Homestead.json
+Homestead.yaml
+
+# Logs
+npm-debug.log
+npm-debug.log*
+yarn-error.log
+yarn-debug.log*
+pnpm-debug.log*
+/storage/*.log
+
+# Editors & IDEs
+/.fleet
+/.idea
+/.vscode
+/.nova
+/.zed
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.buildpath
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Misc
+/.phpunit.result.cache
+*.swp
+*.swo
+*~
+
+/deployment
